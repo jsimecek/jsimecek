@@ -1,1 +1,1 @@
-There are too many vulnerabilities these days and it's hard to keep up, so I've been forced to make most of my work private. I only leave public the projects that are not exploitable. If you want to know what else I'm working on, message me.
+There are too many vulnerabilities these days and it's hard to keep up, so I've been forced to make most of my work private. I only leave public the projects that are not exploitable or truly open source. If you want to know what else I'm working on, message me.
